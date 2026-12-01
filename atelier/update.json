@@ -1,6 +1,6 @@
 {
- "version": "1.3.6",
- "notes": "Partage automatique optionnel des conversations en mode test (avec consentement), correctifs de fluidite",
- "zip": "archie-1.3.6.zip",
- "sha256": "58a6a7940500ca0e72568e1eee9d114619d4fba66220a44f30b7a6d3cd06e4a1"
+ "version": "1.3.7",
+ "notes": "Agenda: renommer un evenement pour de vrai, garde titre et heure pendant la conversation, 3x plus rapide; ne s entend plus lui-meme; plus patient; reessaie apres une panne; salutation courte au redemarrage",
+ "zip": "archie-1.3.7.zip",
+ "sha256": "663a62a754bb982dcd9fdfa55ecb0416c2b9b6a4ed6a26bcaa3605ec38fdbd54"
 }
