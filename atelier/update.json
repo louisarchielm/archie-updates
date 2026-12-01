@@ -1,6 +1,6 @@
 {
- "version": "1.3.9",
- "notes": "Ecoute plus stricte face a la tele et aux voix en arriere-plan, ne se coupe plus avec sa propre voix ni ses petites phrases d attente, reponse vide de l IA corrigee (la reflexion ne mange plus la reponse)",
- "zip": "archie-1.3.9.zip",
- "sha256": "e5af98d05d03651462948dde4c1df29a21d4a8e40803154f5a2e3c5e008869f3"
+ "version": "1.4.0",
+ "notes": "Question sur les courriels de prospection : il dit ce qui a ete envoye et qui a repondu, correction de l erreur de reflexion (Sonnet), reponses rapides sans longue reflexion",
+ "zip": "archie-1.4.0.zip",
+ "sha256": "eff5b742a7b49759932d63daf1c0e4dc0bb6c1628635bf9e05bfe9c9556cde67"
 }
