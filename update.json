@@ -1,6 +1,6 @@
 {
- "version": "1.4.0",
- "notes": "Question sur les courriels de prospection : il dit ce qui a ete envoye et qui a repondu, correction de l erreur de reflexion (Sonnet), reponses rapides sans longue reflexion",
- "zip": "archie-1.4.0.zip",
- "sha256": "b8ed8bd9d43dd4da8725d1401765f0d5f7b7bdda05bf5ef1bba94e96f43681cb"
+ "version": "1.4.1",
+ "notes": "Il peut ecrire des textos a vos contacts (brouillon puis oui, envoye depuis votre iPhone), la liste de ce qu il sait faire mentionne les textos, signalement d erreur dans la bonne langue",
+ "zip": "archie-1.4.1.zip",
+ "sha256": "4baadecf7fc33dd3fe767a81eb4cfe641c45cea5b886c4ffc1ce5a6feee2ae8f"
 }
