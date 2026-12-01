@@ -1,6 +1,6 @@
 {
- "version": "1.3.8",
- "notes": "Renommer ou deplacer un evenement par sa date avec un oui, change mon evenement demande quoi faire, speak English please marche, ne dit plus avoir renomme sans l avoir fait, meteo gardee en memoire (salutation rapide), p.m. lu en une phrase, reponse vide de l IA reessayee",
- "zip": "archie-1.3.8.zip",
- "sha256": "34b29ab474f220d08c8db1ef7bdb2a6f8a9a3ab8e8ae37950afa28336fd3b6c0"
+ "version": "1.3.9",
+ "notes": "Ecoute plus stricte face a la tele et aux voix en arriere-plan, ne se coupe plus avec sa propre voix ni ses petites phrases d attente, reponse vide de l IA corrigee (la reflexion ne mange plus la reponse)",
+ "zip": "archie-1.3.9.zip",
+ "sha256": "d595b556ac5abc3d3e646d6127ef084cf8c6fad0cd2bf7fdd769cbe8d7f53332"
 }
