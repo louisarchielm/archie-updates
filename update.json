@@ -1,6 +1,6 @@
 {
- "version": "1.4.1",
- "notes": "Il peut ecrire des textos a vos contacts (brouillon puis oui, envoye depuis votre iPhone), la liste de ce qu il sait faire mentionne les textos, signalement d erreur dans la bonne langue",
- "zip": "archie-1.4.1.zip",
- "sha256": "4baadecf7fc33dd3fe767a81eb4cfe641c45cea5b886c4ffc1ce5a6feee2ae8f"
+ "version": "1.5.0",
+ "notes": "Controle de l ordinateur (Avance et Expert, desactive par defaut): Archie voit l ecran, clique et tape avec garde-fous, commande par texto. Expert: fiscalite, semaine de publications. Garage: bons de travail automatises",
+ "zip": "archie-1.5.0.zip",
+ "sha256": "05c623f777b0193a94cee5e787cbf57436d99d1e94e59417d6af0d8c01e9b788"
 }
