@@ -1,6 +1,6 @@
 {
- "version": "1.5.1",
- "notes": "Reglages plus clairs: interrupteurs, choix et ajout d une chanson pour l alarme; publications Buffer en mode file corrigees; voix lente relancee; renommer un evenement avec ponctuation corrige",
- "zip": "archie-1.5.1.zip",
- "sha256": "58fdc31d27b6360c076f42b01542b9096cc58bbefe9225b579af0aad72bff66d"
+ "version": "1.5.2",
+ "notes": "Archie comprend beaucoup plus de facons de demander: texto ou appel a mon telephone, ferme ca, minuteurs et comptes a rebours, agenda, reglages, rendez-vous en francais; moins de fausses alertes",
+ "zip": "archie-1.5.2.zip",
+ "sha256": "e3dae5ac382b47a0d4b8459683b277ae83c4a5bb03efc4b59e5f4b10928063e4"
 }
