@@ -1,6 +1,6 @@
 {
- "version": "1.5.4",
- "notes": "Archie ecoute mieux: repond plus souvent dans une conversation, ne s arrete plus pour un bruit ou le son de sa propre voix, et le guide des textos comprend etape 1, etape 2",
- "zip": "archie-1.5.4.zip",
- "sha256": "d54992f75346d8fb9920cfee4d84cd9ee18b8b643a3e1926a3cd7884230c4486"
+ "version": "1.5.5",
+ "notes": "Guide des textos iPhone beaucoup plus clair (12 etapes detaillees); demander a Archie de passer en francais ou en anglais marche avec n importe quelle phrase",
+ "zip": "archie-1.5.5.zip",
+ "sha256": "ee911e91804a08aecc32f147f8f571738a297c8a9014da6c51ec29208f9bf318"
 }
