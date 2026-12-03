@@ -1,6 +1,6 @@
 {
- "version": "1.5.0",
- "notes": "Controle de l ordinateur (Avance et Expert, desactive par defaut): Archie voit l ecran, clique et tape avec garde-fous, commande par texto. Expert: fiscalite, semaine de publications. Garage: bons de travail automatises",
- "zip": "archie-1.5.0.zip",
- "sha256": "c8626083dcc20ac77baa13c2cb253898966b31a774b753b28993d418b074a21f"
+ "version": "1.5.1",
+ "notes": "Reglages plus clairs: interrupteurs, choix et ajout d une chanson pour l alarme; publications Buffer en mode file corrigees; voix lente relancee; renommer un evenement avec ponctuation corrige",
+ "zip": "archie-1.5.1.zip",
+ "sha256": "cf1c8e20884fef52cee51476582806dc2e603a341bb12d355eeb33f50048eb41"
 }
