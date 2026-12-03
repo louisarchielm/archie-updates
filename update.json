@@ -1,6 +1,6 @@
 {
- "version": "1.5.3",
- "notes": "Archie vous guide pas a pas pour configurer les textos de l iPhone: dites suivant, retour, ou ou vous etes bloque",
- "zip": "archie-1.5.3.zip",
- "sha256": "7419ff56ebff5da87c957c2982b608310d02971b2854c594b567626b68e249a5"
+ "version": "1.5.4",
+ "notes": "Archie ecoute mieux: repond plus souvent dans une conversation, ne s arrete plus pour un bruit ou le son de sa propre voix, et le guide des textos comprend etape 1, etape 2",
+ "zip": "archie-1.5.4.zip",
+ "sha256": "d54992f75346d8fb9920cfee4d84cd9ee18b8b643a3e1926a3cd7884230c4486"
 }
