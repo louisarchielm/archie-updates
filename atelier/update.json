@@ -1,6 +1,6 @@
 {
- "version": "1.5.2",
- "notes": "Archie comprend beaucoup plus de facons de demander: texto ou appel a mon telephone, ferme ca, minuteurs et comptes a rebours, agenda, reglages, rendez-vous en francais; moins de fausses alertes",
- "zip": "archie-1.5.2.zip",
- "sha256": "68609be308cbd0c9f63b178d88dc561372123e12c09b18bd72ec2a061c8fed95"
+ "version": "1.5.3",
+ "notes": "Archie vous guide pas a pas pour configurer les textos de l iPhone: dites suivant, retour, ou ou vous etes bloque",
+ "zip": "archie-1.5.3.zip",
+ "sha256": "6aa5475ce9c2e2cca5a55e7c58fcdf7e0aa1f82331e41b551822f7130b6bcc82"
 }
