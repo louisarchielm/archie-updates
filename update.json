@@ -1,6 +1,6 @@
 {
- "version": "1.5.5",
- "notes": "Guide des textos iPhone beaucoup plus clair (12 etapes detaillees); demander a Archie de passer en francais ou en anglais marche avec n importe quelle phrase",
- "zip": "archie-1.5.5.zip",
- "sha256": "ee911e91804a08aecc32f147f8f571738a297c8a9014da6c51ec29208f9bf318"
+ "version": "1.5.6",
+ "notes": "Le reveil: la musique baisse beaucoup et plus vite quand Archie parle, pour qu on l entende bien; la voix suit toujours la langue de la phrase; changer de langue marche sans nommer la langue; Archie explique quand il vous appelle et ne lance plus d appel par erreur; mots qui declenchent un appel (urgent, important); reponses jamais coupees; guide des textos en francais",
+ "zip": "archie-1.5.6.zip",
+ "sha256": "ab3b4dd5442c91732545cb25b7b0ab26c5ae1b0d6e0d1ebadf8a0ede08a36144"
 }
