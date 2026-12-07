@@ -1,6 +1,6 @@
 {
- "version": "1.5.6",
- "notes": "Le reveil: la musique baisse beaucoup et plus vite quand Archie parle, pour qu on l entende bien; la voix suit toujours la langue de la phrase; changer de langue marche sans nommer la langue; Archie explique quand il vous appelle et ne lance plus d appel par erreur; mots qui declenchent un appel (urgent, important); reponses jamais coupees; guide des textos en francais",
- "zip": "archie-1.5.6.zip",
- "sha256": "f87ac5ca8e055f5d14ea0423794111f4e4678098584e8f39590c9d5c4213aaac"
+ "version": "1.5.7",
+ "notes": "Archie se reveille avec un bonjour quand vous dites son nom apres un long silence (Hey Archie, wake up); le reste de la 1.5.6 : musique du reveil qui baisse, voix et langue, regle d appel, mots d appel, reponses completes, guide des textos",
+ "zip": "archie-1.5.7.zip",
+ "sha256": "0cb11d282320e302ea5ce4294e6bf076a7f692ad0dc998c92ef55bfe7e7e51eb"
 }
