@@ -1,6 +1,6 @@
 {
- "version": "1.5.9",
- "notes": "Archie ne pretend plus avoir deplace ou corrige une alarme ou un evenement quand il ne l a pas fait; plus de doublon d alarme a la meme heure; mode sommeil; confirme les alarmes existantes",
- "zip": "archie-1.5.9.zip",
- "sha256": "2fd274308c376e0114e8585949330c90d648f2b907f379a7dd8520faca13bbce"
+ "version": "1.5.10",
+ "notes": "Archie ne parle plus d agenda quand on parle d alarme ou de sommeil; go to sleep marche meme avec parfait ou now devant; plus de fausses promesses de modifier une alarme ou un evenement; pas de doublon d alarme",
+ "zip": "archie-1.5.10.zip",
+ "sha256": "789bf116b2e4e46e0fa970729b4f5bb4fc05830856a95aa063805d52064f76a9"
 }
