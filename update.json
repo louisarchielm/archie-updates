@@ -1,6 +1,6 @@
 {
- "version": "1.5.10",
- "notes": "Archie ne parle plus d agenda quand on parle d alarme ou de sommeil; go to sleep marche meme avec parfait ou now devant; plus de fausses promesses de modifier une alarme ou un evenement; pas de doublon d alarme",
- "zip": "archie-1.5.10.zip",
- "sha256": "789bf116b2e4e46e0fa970729b4f5bb4fc05830856a95aa063805d52064f76a9"
+ "version": "1.5.11",
+ "notes": "Une alarme du matin est maintenant un vrai reveil: la musique (au hasard parmi vos chansons), la voix d Archie et il continue jusqu a ce que vous repondiez; plus de simple sonnerie unique",
+ "zip": "archie-1.5.11.zip",
+ "sha256": "a36f899b9607570ad2e1a3ab1759ad531a62bccf4697dc7b184e07d487266f4d"
 }
