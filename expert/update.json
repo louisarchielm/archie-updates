@@ -1,6 +1,6 @@
 {
- "version": "1.5.7",
- "notes": "Archie se reveille avec un bonjour quand vous dites son nom apres un long silence (Hey Archie, wake up); le reste de la 1.5.6 : musique du reveil qui baisse, voix et langue, regle d appel, mots d appel, reponses completes, guide des textos",
- "zip": "archie-1.5.7.zip",
- "sha256": "0cb11d282320e302ea5ce4294e6bf076a7f692ad0dc998c92ef55bfe7e7e51eb"
+ "version": "1.5.8",
+ "notes": "Mode sommeil: dites dors ou sleep, il n ecoute que son nom; il confirme vos alarmes quand vous demandez en avez-vous une; repondre juste l heure regle l alarme au lieu de l agenda; reveil par bonjour apres un long silence",
+ "zip": "archie-1.5.8.zip",
+ "sha256": "1ebfb8486f021f542bff80c6236bbe24c59833c76e1962a3813587c1afaee368"
 }
