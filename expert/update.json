@@ -1,6 +1,6 @@
 {
- "version": "1.5.8",
- "notes": "Mode sommeil: dites dors ou sleep, il n ecoute que son nom; il confirme vos alarmes quand vous demandez en avez-vous une; repondre juste l heure regle l alarme au lieu de l agenda; reveil par bonjour apres un long silence",
- "zip": "archie-1.5.8.zip",
- "sha256": "1ebfb8486f021f542bff80c6236bbe24c59833c76e1962a3813587c1afaee368"
+ "version": "1.5.9",
+ "notes": "Archie ne pretend plus avoir deplace ou corrige une alarme ou un evenement quand il ne l a pas fait; plus de doublon d alarme a la meme heure; mode sommeil; confirme les alarmes existantes",
+ "zip": "archie-1.5.9.zip",
+ "sha256": "17ab561003eb14469941fbd3ceb2b5dba4781ff0b1e4d074d6546d2c7f78a233"
 }
