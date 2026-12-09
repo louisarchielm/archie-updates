@@ -1,6 +1,6 @@
 {
- "version": "1.5.11",
- "notes": "Une alarme du matin est maintenant un vrai reveil: la musique (au hasard parmi vos chansons), la voix d Archie et il continue jusqu a ce que vous repondiez; plus de simple sonnerie unique",
- "zip": "archie-1.5.11.zip",
- "sha256": "50d21aa647c2e4c3e866fb3325e57268e55370167ec30f32f9c2bb7973dd56db"
+ "version": "1.5.12",
+ "notes": "Dire oublie le reveil, forget the alarm ou ne me reveille pas annule vraiment l alarme au lieu de seulement le dire; reveil du matin complet",
+ "zip": "archie-1.5.12.zip",
+ "sha256": "3e065b050f42ac8f1261aa4d4d2d67ca38f711089975e947bb08589de1c9bfb4"
 }
