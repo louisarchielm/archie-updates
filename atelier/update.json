@@ -1,6 +1,6 @@
 {
- "version": "1.5.12",
- "notes": "Dire oublie le reveil, forget the alarm ou ne me reveille pas annule vraiment l alarme au lieu de seulement le dire; reveil du matin complet",
- "zip": "archie-1.5.12.zip",
- "sha256": "515be6fecbd47678d47da45024887da752bb0da204eb8a926ae99e6c2f8a730e"
+ "version": "1.5.13",
+ "notes": "Courriels pertinents annonces; prioritaires: appel sauf si on parle avec Archie; Expert: permissions, reponses de nuit, equipe d agents (chef de cabinet, courriel, agenda, prospection, comptabilite), rapport hebdo",
+ "zip": "archie-1.5.13.zip",
+ "sha256": "619da2cd4701c0ad7cae11d5aef88d20c9de7fe036f739764c3282d4985ede79"
 }
