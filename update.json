@@ -1,6 +1,6 @@
 {
- "version": "1.5.13",
- "notes": "Courriels pertinents annonces; prioritaires: appel sauf si on parle avec Archie; Expert: permissions, reponses de nuit, equipe d agents (chef de cabinet, courriel, agenda, prospection, comptabilite), rapport hebdo",
- "zip": "archie-1.5.13.zip",
- "sha256": "fec4e804ca1d8aa2750dbacac12612402d1a6f057180b5ca8340b0df066cd208"
+ "version": "1.5.14",
+ "notes": "Nouvelle apparence (barre du haut, reglages en pleine page, fond plus clair), jusqu a 5 comptes courriel (Outlook, Gmail, iCloud, Yahoo), demarrage plus rapide",
+ "zip": "archie-1.5.14.zip",
+ "sha256": "35150a66815878101bfbdbd776b81a86c84f60b9d289c12d57fa93987956727e"
 }
