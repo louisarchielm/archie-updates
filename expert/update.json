@@ -1,6 +1,6 @@
 {
- "version": "1.5.14",
- "notes": "Nouvelle apparence (barre du haut, reglages en pleine page, fond plus clair), jusqu a 5 comptes courriel (Outlook, Gmail, iCloud, Yahoo), demarrage plus rapide",
- "zip": "archie-1.5.14.zip",
- "sha256": "4c228d299561c3d123b136590ff6317abfb4a33591f642ca2e5659e0595c7d94"
+ "version": "1.5.16",
+ "notes": "Fiabilite et conversation : reponses jamais vides, francais par defaut, voix quebecoise au telephone, reglage monsieur/madame, messages d'erreur clairs ; un brouillon de courriel n'est plus envoye par un ok qui parlait d'autre chose ; demandes mieux comprises (Archie, svp, fautes de frappe)",
+ "zip": "archie-1.5.16.zip",
+ "sha256": "187c416c35977674b20c6daa89ce421005cee27da7d2f8ce5b11e878c5374cd8"
 }
