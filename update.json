@@ -1,6 +1,6 @@
 {
- "version": "1.5.17",
- "notes": "Courriels importants non lus, expediteur pas important, bouton Fermer, rappels d'agenda, prospection specialisee assurance (Expert), corrections",
- "zip": "archie-1.5.17.zip",
- "sha256": "3dae9be61faecab3a3c0c5f7afac1be75f11a8260421382532a976ea0adbaf66"
+ "version": "1.5.18",
+ "notes": "Les reponses aux courriels ne vont plus dans l'agenda : rappel et reponse proposee dans Archie, un seul texto au maximum apres une longue absence.",
+ "zip": "archie-1.5.18.zip",
+ "sha256": "d9620ce33879c39a9de421d46d997172b291d49763f8e0a9a5b0c33b694ba68e"
 }
