@@ -1,6 +1,6 @@
 {
  "version": "1.5.18",
- "notes": "Les reponses aux courriels ne vont plus dans l'agenda : rappel et reponse proposee dans Archie, un seul texto au maximum apres une longue absence.",
+ "notes": "Les reponses aux courriels ne vont plus dans l'agenda : rappel et reponse proposee dans Archie, un seul texto au maximum apres une longue absence. Une seule voix par reponse.",
  "zip": "archie-1.5.18.zip",
- "sha256": "d9620ce33879c39a9de421d46d997172b291d49763f8e0a9a5b0c33b694ba68e"
+ "sha256": "2eaace60d3dbdba931c6caf8762d3e5c0c6255137374ad7bd077543f2fed79f1"
 }
