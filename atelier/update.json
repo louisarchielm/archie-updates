@@ -1,6 +1,6 @@
 {
- "version": "1.5.16",
- "notes": "Fiabilite et conversation : reponses jamais vides, francais par defaut, voix quebecoise au telephone, reglage monsieur/madame, messages d'erreur clairs ; un brouillon de courriel n'est plus envoye par un ok qui parlait d'autre chose ; demandes mieux comprises (Archie, svp, fautes de frappe)",
- "zip": "archie-1.5.16.zip",
- "sha256": "4ca1de229d457f8550e32968ded52bf4d8ac261d62d9f8f8cdbb2c4976bc18b8"
+ "version": "1.5.19",
+ "notes": "Archie parait plus rapide : il repond tout de suite << Je m'en occupe, monsieur >> et pose ses questions apres.",
+ "zip": "archie-1.5.19.zip",
+ "sha256": "c2c0e65ec49c80b66cddcfc0bf9c62f687b0068249fdb60ac40448444d6ec43e"
 }
