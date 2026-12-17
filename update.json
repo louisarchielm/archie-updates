@@ -1,6 +1,6 @@
 {
- "version": "1.5.20",
- "notes": "Écoute des appels en option (appels d'affaires seulement), appel raconté après coup avec suivis et rappels.",
- "zip": "archie-1.5.20.zip",
- "sha256": "dd54ad1b7794c034fd5f9755188b0a4ce5fcbec8390c885c1f2d93ed84c8c0b0"
+ "version": "1.5.21",
+ "notes": "Compétences sur demande (Avancée, Expert, Atelier), arrêt d'urgence « Arrête tout », utilisation en pourcentage, messages clairs sans Internet, rappels plus fiables, corrections.",
+ "zip": "archie-1.5.21.zip",
+ "sha256": "8137d82a2dddc17de723c600f6ab251c3f0558c350e4bd9fda40db754bbefddc"
 }
