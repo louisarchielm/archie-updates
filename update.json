@@ -1,6 +1,6 @@
 {
- "version": "1.5.19",
- "notes": "Archie parait plus rapide : il repond tout de suite << Je m'en occupe, monsieur >> et pose ses questions apres.",
- "zip": "archie-1.5.19.zip",
- "sha256": "d2bf56e78e49d488af8eddb6e8f4634d48bd118b3ec00ee231511298704970fc"
+ "version": "1.5.20",
+ "notes": "Écoute des appels en option (appels d'affaires seulement), appel raconté après coup avec suivis et rappels.",
+ "zip": "archie-1.5.20.zip",
+ "sha256": "dd54ad1b7794c034fd5f9755188b0a4ce5fcbec8390c885c1f2d93ed84c8c0b0"
 }
