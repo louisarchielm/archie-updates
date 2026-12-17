@@ -1,6 +1,6 @@
 {
- "version": "1.5.22",
- "notes": "Version garage : ne parle plus des autres versions. Version Base : plus de fausse réponse sur les appels.",
- "zip": "archie-1.5.22.zip",
- "sha256": "0b179c2ff262a1d9b7cea2204431010ae39c99c6e23a5b274a1d0008b64b603d"
+ "version": "1.5.23",
+ "notes": "Agenda Outlook (au choix avec iCloud), petites corrections",
+ "zip": "archie-1.5.23.zip",
+ "sha256": "0acb59ccff4c595923a329a40cd12f26bb6f953cb7170cb55d768fef4eb1126e"
 }
