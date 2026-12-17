@@ -1,6 +1,6 @@
 {
- "version": "1.5.23",
- "notes": "Agenda Outlook (au choix avec iCloud), petites corrections",
- "zip": "archie-1.5.23.zip",
- "sha256": "0acb59ccff4c595923a329a40cd12f26bb6f953cb7170cb55d768fef4eb1126e"
+ "version": "1.5.24",
+ "notes": "Archie ne s'entend plus lui-meme quand il parle",
+ "zip": "archie-1.5.24.zip",
+ "sha256": "c0071fb36bc4e92b1253ac3edc48da5a1e0f66b5c7f279fe9a8169bde0cbfb34"
 }
