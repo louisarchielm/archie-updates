@@ -1,6 +1,6 @@
 {
- "version": "1.5.21",
- "notes": "Compétences sur demande (Avancée, Expert, Atelier), arrêt d'urgence « Arrête tout », utilisation en pourcentage, messages clairs sans Internet, rappels plus fiables, corrections.",
- "zip": "archie-1.5.21.zip",
- "sha256": "d97bcdb120ed0232cf31f41f1dce8dc81e4455639fba0b4ea3f612c7a0cd19a4"
+ "version": "1.5.22",
+ "notes": "Version garage : ne parle plus des autres versions. Version Base : plus de fausse réponse sur les appels.",
+ "zip": "archie-1.5.22.zip",
+ "sha256": "0b179c2ff262a1d9b7cea2204431010ae39c99c6e23a5b274a1d0008b64b603d"
 }
