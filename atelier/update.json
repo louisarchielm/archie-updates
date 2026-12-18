@@ -1,6 +1,6 @@
 {
- "version": "1.5.24",
- "notes": "Archie ne s'entend plus lui-meme quand il parle",
- "zip": "archie-1.5.24.zip",
- "sha256": "c0071fb36bc4e92b1253ac3edc48da5a1e0f66b5c7f279fe9a8169bde0cbfb34"
+ "version": "1.5.25",
+ "notes": "Garage : plus de textos iPhone ni de recherche web sur les nouveaux contacts; autant de mécaniciens que vous voulez en même temps (déplacer un travail ne bloque plus sur les autres mécaniciens).",
+ "zip": "archie-1.5.25.zip",
+ "sha256": "2914379350d31ab7d4d0c7900b90e3b3293903d09b91dcbfbcaa99258f01b9df"
 }
