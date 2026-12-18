@@ -1,6 +1,6 @@
 {
- "version": "1.5.25",
- "notes": "Garage : plus de textos iPhone ni de recherche web sur les nouveaux contacts; autant de mécaniciens que vous voulez en même temps (déplacer un travail ne bloque plus sur les autres mécaniciens).",
- "zip": "archie-1.5.25.zip",
- "sha256": "2914379350d31ab7d4d0c7900b90e3b3293903d09b91dcbfbcaa99258f01b9df"
+ "version": "1.5.26",
+ "notes": "Alarme : Claude d'abord, lecture de l'heure en secours sans Claude. Dictée longue. Google Agenda. Archie demande un oui avant d'ajouter un rendez-vous ou un bon de travail. Archie parle seulement quand on lui parle (sauf le retour après un appel).",
+ "zip": "archie-1.5.26.zip",
+ "sha256": "eba2708694e1b0ff9300cc83eb98b5c6cf4d20d0c84074f1b3ec2bb0993e7a7f"
 }

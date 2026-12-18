@@ -1,6 +1,6 @@
 {
- "version": "1.5.24",
- "notes": "Archie ne s'entend plus lui-meme quand il parle",
- "zip": "archie-1.5.24.zip",
- "sha256": "cd5665e80a20306778ec336cd6907034f64bb13da565118b7bdfe1b7a1b3e9fa"
+ "version": "1.5.26",
+ "notes": "Alarme : Claude d'abord, lecture de l'heure en secours sans Claude. Dictée longue. Google Agenda. Archie demande un oui avant d'ajouter un rendez-vous. Nouveau réveil : salut différent chaque matin, l'heure et la température.",
+ "zip": "archie-1.5.26.zip",
+ "sha256": "5496a44b405f8d423085d5f4f9f00c5ff40b21aa2664885118517bd8817ab126"
 }
