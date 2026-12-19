@@ -1,6 +1,6 @@
 {
- "version": "1.5.26",
- "notes": "Alarme : Claude d'abord, lecture de l'heure en secours sans Claude. Dictée longue. Google Agenda. Archie demande un oui avant d'ajouter un rendez-vous. Nouveau réveil : salut différent chaque matin, l'heure et la température.",
- "zip": "archie-1.5.26.zip",
- "sha256": "5496a44b405f8d423085d5f4f9f00c5ff40b21aa2664885118517bd8817ab126"
+ "version": "1.5.27",
+ "notes": "Corrections : la langue change quand on le demande (« Back to English »), un vieux brouillon n'est envoyé qu'après avoir redit à qui et quoi, titres de rendez-vous plus propres, « bloque vendredi de 14 h à 17 h » compris, un rappel se corrige pour vrai, messages d'erreur dans une seule langue, rappels avec vos propres mots, vouvoiement, suivis d'appel mieux datés.",
+ "zip": "archie-1.5.27.zip",
+ "sha256": "573497ed1f39acdd9bdea71b4f9f21bd957e5bb81b5568aa350563221d5065ff"
 }
