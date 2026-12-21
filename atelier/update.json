@@ -1,6 +1,6 @@
 {
- "version": "1.5.27",
- "notes": "Corrections : la langue change quand on le demande (« Back to English »), un vieux brouillon n'est envoyé qu'après avoir redit à qui et quoi, titres de rendez-vous plus propres, « bloque vendredi de 14 h à 17 h » compris, un rappel se corrige pour vrai, messages d'erreur dans une seule langue, rappels avec vos propres mots, vouvoiement, suivis d'appel mieux datés.",
- "zip": "archie-1.5.27.zip",
- "sha256": "728f3f6a97c55d8ffb4c87c3178a0adee7581355ac4375c0d5e8ca43f06b6046"
+ "version": "1.5.28",
+ "notes": "Nouvel écran style « Jarvis » en bleu : orbe lumineux qui change quand Archie écoute et quand il parle, grande horloge, et petits panneaux avec la date, l'état, les prochains rendez-vous, les rappels et la météo.",
+ "zip": "archie-1.5.28.zip",
+ "sha256": "a212462ffa123e99d51903c4f759f6e5f1d9b5996fd0b4c93fc8fc7f5db8e9db"
 }
