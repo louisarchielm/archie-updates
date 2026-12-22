@@ -1,6 +1,6 @@
 {
- "version": "1.5.28",
- "notes": "Nouvel écran style « Jarvis » en bleu : orbe lumineux qui change quand Archie écoute et quand il parle, grande horloge, et petits panneaux avec la date, l'état, les prochains rendez-vous, les rappels et la météo.",
- "zip": "archie-1.5.28.zip",
- "sha256": "c8e31c6217841310c5a77572dabdff87bc1fbc2606508032bbaecdf58378694c"
+ "version": "1.5.29",
+ "notes": "Correction : un ancien fichier de prospects ne fait plus planter la prospection ni la lecture des réponses de prospects. L'ancien fichier est gardé de côté, rien n'est effacé.",
+ "zip": "archie-1.5.29.zip",
+ "sha256": "3b15d1ff55408cfb1845db6ee5eb82b576670f89d35a27db98e24cb06b7fc272"
 }
