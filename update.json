@@ -1,6 +1,6 @@
 {
- "version": "1.5.29",
- "notes": "Correction : un ancien fichier de prospects ne fait plus planter la prospection ni la lecture des réponses de prospects. L'ancien fichier est gardé de côté, rien n'est effacé.",
- "zip": "archie-1.5.29.zip",
- "sha256": "c63680c281b8bd989425fb0ede3323bf3bd9a6168354293ed7202a12ce092d2f"
+ "version": "1.5.30",
+ "notes": "Voix corrigée : une seule voix par réponse (la voix québécoise pour le français, la voix anglaise pour l'anglais), et Archie ne se coupe plus en entendant sa propre voix. Dites « Archie » ou « stop » pour l'interrompre.",
+ "zip": "archie-1.5.30.zip",
+ "sha256": "f3eaea116a97753ecd41fc306c7b0901d653d98df1e084b20a23c19dee6c6d88"
 }

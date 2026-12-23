@@ -1,6 +1,6 @@
 {
- "version": "1.5.28",
- "notes": "Nouvel écran style « Jarvis » en bleu : orbe lumineux qui change quand Archie écoute et quand il parle, grande horloge, et petits panneaux avec la date, l'état, les prochains rendez-vous, les rappels et la météo.",
- "zip": "archie-1.5.28.zip",
- "sha256": "a212462ffa123e99d51903c4f759f6e5f1d9b5996fd0b4c93fc8fc7f5db8e9db"
+ "version": "1.5.30",
+ "notes": "Voix corrigée : une seule voix par réponse (la voix québécoise pour le français, la voix anglaise pour l'anglais), et Archie ne se coupe plus en entendant sa propre voix. Dites « Archie » ou « stop » pour l'interrompre.",
+ "zip": "archie-1.5.30.zip",
+ "sha256": "b8876b25dd0df715a673e7bd70bedcf2b2d80d5796883336a8a999270c99e312"
 }
